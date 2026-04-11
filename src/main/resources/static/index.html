@@ -2,21 +2,56 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Proyecto HR - Inicio</title>
-    <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center;
-       padding-top: 50px; }
-        h1 { color: #2c3e50; }
-        .status { color: green; font-weight: bold; }
-        .info { background-color: #f0f0f0; padding: 20px; display: inline-block; border-radius: 8px;}
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Spring Solutions - Portal</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="info">
-    <h1> ProyectoHrSpringBoot</h1>
-    <p>Estado del Servidor: <span class="status">EN LÍNEA</span></p>
-    <p>Si ves este mensaje, Spring Boot ha inicializado correctamente el servidor Tomcat.</p>
-    <p><i>Paso 1 completado con éxito.</i></p>
+<nav class="navbar">
+    <div class="logo">🚀 HR SPRING SOLUTIONS</div>
+    <ul class="nav-links">
+        <li><a href="#" class="active">Inicio</a></li>
+        <li><a href="#">Reportes</a></li>
+        <li><a href="#">Configuración</a></li>
+        <li><a href="#">Salir (Admin)</a></li>
+    </ul>
+</nav>
+<header class="hero">
+    <div class="hero-content">
+        <h1>Bienvenido al Panel de Gestión</h1>
+        <p>Administra el capital humano, ubicaciones y estructura organizacional de manera
+            eficiente.</p>
+    </div>
+</header>
+<div class="container dashboard-grid">
+
+    <a href="employees.html" class="card module-card">
+        <div class="icon">👥</div>
+        <h3>Empleados</h3>
+        <p>Gestión de altas, bajas y actualización de personal.</p>
+        <span class="status active">Disponible</span>
+    </a>
+    <div class="card module-card disabled">
+        <div class="icon">🏢</div>
+        <h3>Departamentos</h3>
+        <p>Estructura organizativa y asignación de jefes.</p>
+        <span class="status">Próximamente</span>
+    </div>
+    <div class="card module-card disabled">
+        <div class="icon">📍</div>
+        <h3>Ubicaciones</h3>
+        <p>Gestión de oficinas, direcciones y países.</p>
+        <span class="status">Próximamente</span>
+    </div>
+    <div class="card module-card disabled">
+        <div class="icon">💼</div>
+        <h3>Puestos de Trabajo</h3>
+        <p>Definición de roles y escalas salariales.</p>
+        <span class="status">Próximamente</span>
+    </div>
 </div>
+<footer class="footer">
+    <p>&copy; 2024 HR Spring Solutions. Desarrollado con Spring Boot & JPA.</p>
+</footer>
 </body>
 </html>

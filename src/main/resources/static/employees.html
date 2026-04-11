@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Empleados - HR Spring</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">🚀 HR SPRING SOLUTIONS</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="employees.html" class="active">Empleados</a></li>
+    </ul>
+</nav>
+<div class="container" style="margin-top: 20px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom:
+20px;">
+        <h2>👤 Módulo de Gestión de Empleados</h2>
+        <a href="index.html" class="btn-secondary" style="text-decoration: none;">⬅ Volver al
+            Dashboard</a>
+    </div>
+    <div class="card form-container">
+        <h3 id="formTitle">➕ Nuevo Empleado</h3>
+        <input type="hidden" id="empId">
+        <div class="form-grid">
+            <div>
+                <label>Nombre:</label>
+                <input type="text" id="firstName" placeholder="Ej. Steven" required>
+            </div>
+            <div>
+                <label>Apellidos:</label>
+                <input type="text" id="lastName" placeholder="Ej. King" required>
+            </div>
+            <div>
+                <label>Email:</label>
+                <input type="email" id="email" placeholder="steven.king@company.com" required>
+            </div>
+            <div>
+                <label>Teléfono:</label>
+                <input type="text" id="phoneNumber" placeholder="515.123.4567">
+            </div>
+            <div>
+                <label>Fecha Contratación:</label>
+                <input type="date" id="hireDate" required>
+            </div>
+            <div>
+                <label>Salario:</label>
+                <input type="number" id="salary" placeholder="0.00" step="0.01" required>
+            </div>
+            <div>
+                <label>ID Puesto (Job ID):</label>
+                <input type="text" id="jobId" value="IT_PROG" placeholder="Ej. IT_PROG" required>
+            </div>
+        </div>
+        <div style="margin-top: 15px;">
+            <button class="btn-primary" onclick="guardarEmpleado()">💾 Guardar Cambios</button>
+            <button class="btn-secondary" onclick="limpiarFormulario()">❌ Cancelar /
+                Limpiar</button>
+        </div>
+    </div>
+    <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h3>📋 Listado de Personal</h3>
+            <button class="btn-secondary" onclick="cargarEmpleados()">🔄 Refrescar Tabla</button>
+        </div>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre Completo</th>
+                <th>Email</th>
+                <th>Puesto</th>
+                <th>Salario</th>
+                <th style="text-align: center;">Acciones</th>
+            </tr>
+            </thead>
+            <tbody id="tablaEmpleados">
+            </tbody>
+        </table>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
